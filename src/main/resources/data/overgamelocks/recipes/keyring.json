@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IiI",
+    "i i",
+    "IiI"
+  ],
+  "key": {
+    "i": {
+      "item": "minecraft:chain"
+    },
+    "I": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "result": {
+    "item": "overgamelocks:keyring"
+  }
+}

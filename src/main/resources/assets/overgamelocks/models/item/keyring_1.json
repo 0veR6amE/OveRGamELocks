@@ -1,0 +1,35 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "overgamelocks:item/keyring_1"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [64.65, -10.61, 47.51],
+			"translation": [-1.25, -2, -1.75],
+			"scale": [0.45, 0.45, 0.45]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [66.49, 2.75, -48.95],
+			"translation": [-1, -2, -1.75],
+			"scale": [0.45, 0.45, 0.45]
+		},
+		"firstperson_righthand": {
+			"rotation": [-95.24, -79.34, -161.02],
+			"translation": [6, 0.5, -3.5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-96.47, -88.56, 110.08],
+			"translation": [6, 0.5, -3.5],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"ground": {
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"fixed": {
+			"rotation": [0, 0, 45]
+		}
+	}
+}

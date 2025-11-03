@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Specification-Title: overgamelocks
+Specification-Vendor: Mokich
+Specification-Version: 1
+Implementation-Title: GrapesLocks
+Implementation-Version: 1.3.9
+Implementation-Vendor: Mokich
+Implementation-Timestamp: 2024-12-26T21:54:33+0500
+MixinConfigs: overgamelocks.mixins.json
+

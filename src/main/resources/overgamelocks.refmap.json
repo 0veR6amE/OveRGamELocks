@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "overgame/locks/mixin/PistonBaseBlockMixin": {
+      "isPushable": "Lnet/minecraft/world/level/block/piston/PistonBaseBlock;isPushable(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;ZLnet/minecraft/core/Direction;)Z"
+    }
+  },
+  "data": {
+    "searge": {
+      "overgame/locks/mixin/PistonBaseBlockMixin": {
+        "isPushable": "Lnet/minecraft/world/level/block/piston/PistonBaseBlock;isPushable(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;ZLnet/minecraft/core/Direction;)Z"
+      }
+    }
+  }
+}

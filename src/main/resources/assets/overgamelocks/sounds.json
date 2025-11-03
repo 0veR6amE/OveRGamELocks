@@ -1,0 +1,22 @@
+{
+  "fail": {
+    "sounds": [
+      "grapeslocks:fail"
+    ]
+  },
+  "set": {
+    "sounds": [
+      "grapeslocks:set"
+    ]
+  },
+  "success": {
+    "sounds": [
+      "grapeslocks:success"
+    ]
+  },
+  "take_result": {
+    "sounds": [
+      "grapeslocks:take_result"
+    ]
+  }
+}

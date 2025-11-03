@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "overgame.locks.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "overgamelocks.refmap.json",
+  "mixins": [
+    "PistonBaseBlockMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
